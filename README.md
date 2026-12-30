@@ -11,9 +11,6 @@
   <a href="https://www.linkedin.com/in/mehuljain923/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
   </a>
-  <a href="mailto:mca_70817704423_mehul@vipstc.edu.in">
-    <img src="https://img.shields.io/badge/Email-Say%20Hi-red?style=flat&logo=gmail" />
-  </a>
 </p>
 
 ---
